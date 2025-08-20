@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <title>Chai & Coffee Corner</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff8f0; color: #2d2d2d; }
+    .header { background: #f4e1c1; padding: 50px 16px; text-align: center; }
+    .header h1 { margin: 0 0 8px; font-size: 32px; color: #5b2c06; }
+    .header p { margin: 0; font-size: 16px; }
+    .container { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+    .section-title { text-align: center; margin: 0 0 16px; font-size: 24px; color: #5b2c06; }
+
+    .menu-list { list-style: none; padding: 0; max-width: 600px; margin: 0 auto; }
+    .menu-list li { display: flex; justify-content: space-between; background: #fff; border: 1px solid #ddd;
+                    border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; }
+    .menu-list span.price { color: #5b2c06; font-weight: bold; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+    .gallery img { width: 100%; height: 140px; object-fit: cover; border: 2px solid #e5d2b8; border-radius: 6px; }
+
+    .reviews { max-width: 700px; margin: 0 auto; }
+    .reviews blockquote { background: #fff; border-left: 4px solid #a0522d; padding: 12px; border-radius: 6px;
+                         margin-bottom: 12px; }
+    .reviews cite { display: block; margin-top: 6px; color: #555; font-style: normal; }
+
+    footer { text-align: center; padding: 20px; background: #f4e1c1; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Chai & Coffee Corner</h1>
+    <p>Serving hot chai, strong filter coffee & local snacks since 1999</p>
+  </header>
+
+  <main class="container">
+
+    <section id="menu">
+      <h2 class="section-title">Our Menu</h2>
+      <ul class="menu-list">
+        <li><strong>Masala Chai</strong> <span class="price">₹20</span></li>
+        <li><strong>Filter Coffee</strong> <span class="price">₹30</span></li>
+        <li><strong>Cold Badam Milk</strong> <span class="price">₹40</span></li>
+        <li><strong>Samosa</strong> <span class="price">₹15</span></li>
+        <li><strong>Vada Pav</strong> <span class="price">₹25</span></li>
+      </ul>
+    </section>
+
+   
+    <section id="gallery">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery">
+        <img src="pic1.jpg" alt="Masala Chai in traditional clay cup" />
+        <img src="pic2.jpeg" alt="South Indian filter coffee in glass" />
+        <img src="pic3.jpeg" alt="Pouring chai into cup" />
+      </div>
+    </section>
+
+   
+    <section id="reviews">
+      <h2 class="section-title">Customer Reviews</h2>
+      <div class="reviews">
+        <blockquote>
+          “The filter coffee here reminds me of home in Chennai. Absolutely perfect!”
+          <cite>— Karthik</cite>
+        </blockquote>
+        <blockquote>
+          “Hot chai with samosa in the evening is the best combo. Love this place.”
+          <cite>— Meera</cite>
+        </blockquote>
+        <blockquote>
+          “Affordable, tasty, and always welcoming. True Indian vibes.”
+          <cite>— Ramesh</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Chai & Coffee Corner-Made with ❤ in India
+  </footer>
+</body>
+</html>
